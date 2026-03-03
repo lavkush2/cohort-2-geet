@@ -1,0 +1,22 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+button{
+    background-color: purple;
+    color: black;
+    position: absolute;
+    left: 45%;
+    top: 45%;
+    font-size: 30px;
+    z-index: 9px;
+    border-radius: 8px;
+}
+
+#main{
+   width: 100%;
+   height: 100vh;
+   background-color: violet;
+}

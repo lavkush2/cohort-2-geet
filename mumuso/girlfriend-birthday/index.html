@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love! 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Confetti Container -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Opening Screen -->
+        <div class="opening-screen" id="openingScreen">
+            <div class="heart-animation">
+                <div class="heart"></div>
+                <div class="heart"></div>
+                <div class="heart"></div>
+            </div>
+            <h1 class="main-title">Click to Open Your Surprise</h1>
+            <p class="subtitle">💖 Made with Love 💖</p>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content" id="mainContent">
+            <!-- Header Section -->
+            <header class="header-section">
+                <div class="floating-hearts">
+                    <span class="floating-heart">💕</span>
+                    <span class="floating-heart">💖</span>
+                    <span class="floating-heart">💗</span>
+                    <span class="floating-heart">💝</span>
+                    <span class="floating-heart">💞</span>
+                </div>
+                <h1 class="birthday-title">
+                    <span class="title-line">Happy</span>
+                    <span class="title-line highlight">Birthday</span>
+                    <span class="title-line">My Beautiful Girl!</span>
+                </h1>
+                <div class="birthday-date" id="birthdayDate"></div>
+            </header>
+
+            <!-- Photo Gallery Section -->
+            <section class="photo-section">
+                <h2 class="section-title">Our Beautiful Memories</h2>
+                <div class="photo-gallery">
+                    <div class="photo-placeholder">
+                        <div class="photo-frame">
+                            <p>Add Your Photo Here</p>
+                            <span class="photo-icon">📸</span>
+                        </div>
+                    </div>
+                    <div class="photo-placeholder">
+                        <div class="photo-frame">
+                            <p>Add Your Photo Here</p>
+                            <span class="photo-icon">📸</span>
+                        </div>
+                    </div>
+                    <div class="photo-placeholder">
+                        <div class="photo-frame">
+                            <p>Add Your Photo Here</p>
+                            <span class="photo-icon">📸</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Birthday Message Section -->
+            <section class="message-section">
+                <h2 class="section-title">A Special Message For You</h2>
+                <div class="message-card">
+                    <div class="message-content">
+                        <p class="message-text">
+                            My Dearest Love,<br><br>
+                            On this special day, I want you to know how incredibly blessed I am to have you in my life. 
+                            Even though we're miles apart, my love for you knows no distance. You light up my world 
+                            in ways words cannot express.<br><br>
+                            Today, I celebrate you - your beautiful smile, your kind heart, your amazing spirit, 
+                            and everything that makes you uniquely you. You deserve all the happiness, love, and 
+                            wonderful moments this world has to offer.<br><br>
+                            Happy Birthday, my love! May this year bring you endless joy, success, and dreams come true. 
+                            I'm sending you all my love, hugs, and kisses across the miles.<br><br>
+                            <span class="signature">Forever Yours 💕</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Wishes Section -->
+            <section class="wishes-section">
+                <h2 class="section-title">Birthday Wishes</h2>
+                <div class="wishes-grid">
+                    <div class="wish-card">
+                        <div class="wish-icon">🎂</div>
+                        <h3>Sweet Moments</h3>
+                        <p>May your day be filled with sweet moments and beautiful memories!</p>
+                    </div>
+                    <div class="wish-card">
+                        <div class="wish-icon">🌟</div>
+                        <h3>Shine Bright</h3>
+                        <p>Keep shining bright like the star you are!</p>
+                    </div>
+                    <div class="wish-card">
+                        <div class="wish-icon">💝</div>
+                        <h3>Endless Love</h3>
+                        <p>Wishing you endless love and happiness!</p>
+                    </div>
+                    <div class="wish-card">
+                        <div class="wish-icon">🎈</div>
+                        <h3>Celebrate You</h3>
+                        <p>Today we celebrate the amazing person you are!</p>
+                    </div>
+                    <div class="wish-card">
+                        <div class="wish-icon">🌹</div>
+                        <h3>Beautiful You</h3>
+                        <p>You are beautiful inside and out!</p>
+                    </div>
+                    <div class="wish-card">
+                        <div class="wish-icon">✨</div>
+                        <h3>Dreams Come True</h3>
+                        <p>May all your dreams come true this year!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interactive Section -->
+            <section class="interactive-section">
+                <h2 class="section-title">Click for More Surprises!</h2>
+                <div class="interactive-buttons">
+                    <button class="surprise-btn" id="confettiBtn">🎉 More Confetti!</button>
+                    <button class="surprise-btn" id="heartBtn">💕 Hearts Everywhere!</button>
+                    <button class="surprise-btn" id="messageBtn">💌 Special Message</button>
+                </div>
+            </section>
+
+            <!-- Countdown Section -->
+            <section class="countdown-section">
+                <h2 class="section-title">Time Until We're Together Again</h2>
+                <div class="countdown-timer" id="countdownTimer">
+                    <div class="time-unit">
+                        <span class="time-value" id="days">0</span>
+                        <span class="time-label">Days</span>
+                    </div>
+                    <div class="time-unit">
+                        <span class="time-value" id="hours">0</span>
+                        <span class="time-label">Hours</span>
+                    </div>
+                    <div class="time-unit">
+                        <span class="time-value" id="minutes">0</span>
+                        <span class="time-label">Minutes</span>
+                    </div>
+                    <div class="time-unit">
+                        <span class="time-value" id="seconds">0</span>
+                        <span class="time-label">Seconds</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>Made with 💕 for the most special person in my life</p>
+                <p class="footer-date">© 2024 - Your Special Day</p>
+            </footer>
+        </div>
+
+        <!-- Special Message Modal -->
+        <div class="modal" id="messageModal">
+            <div class="modal-content">
+                <span class="close-modal" id="closeModal">&times;</span>
+                <h2>💌 A Special Message</h2>
+                <p id="modalMessage"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

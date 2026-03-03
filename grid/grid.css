@@ -1,0 +1,94 @@
+#main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    height: 100vh;
+    gap: 10px; 
+
+    grid-template-areas: "div1 div2 div3"
+                         " div1 div4 div5";
+
+    padding: 12px;
+    background: #000;                     
+}
+
+#main img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+#main > div {
+    overflow: hidden;
+    border-radius: 16px;   
+}
+
+
+
+#div1{
+    background-color: lightslategray;
+    grid-area: div1;
+}
+
+#div2{
+    background-color: black;
+    grid-area: div2;
+}
+
+#div3{
+    background-color: rgb(42, 34, 34);
+    grid-area: div3;
+}
+
+#div4{
+    background-color: rgb(96, 12, 12);
+    grid-area: div4;
+}
+
+#div5{
+    background-color: rgb(4, 34, 65);
+    grid-area:div5;
+}
+
+.card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.1)
+    );
+    color: #fff;
+    font-size: 16px;
+    text-align: center;
+
+    transform: translateY(100%);
+    transition: transform 0.4s ease;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+.card:hover .caption {
+    transform: translateY(0);
+}

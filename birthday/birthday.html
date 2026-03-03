@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Rimjhim ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3,#fad0c4);
+    overflow:hidden;
+    text-align:center;
+    color:white;
+}
+
+/* Glowing Name */
+.glow{
+    font-size:45px;
+    font-weight:bold;
+    color:#fff;
+    text-shadow:
+        0 0 5px #fff,
+        0 0 10px #ff4da6,
+        0 0 20px #ff4da6,
+        0 0 40px #ff1a75,
+        0 0 80px #ff1a75;
+    animation: glowPulse 2s infinite alternate;
+}
+@keyframes glowPulse{
+    from{
+        text-shadow:
+            0 0 5px #fff,
+            0 0 10px #ff4da6,
+            0 0 20px #ff4da6,
+            0 0 40px #ff1a75;
+    }
+    to{
+        text-shadow:
+            0 0 10px #fff,
+            0 0 20px #ff66b3,
+            0 0 40px #ff66b3,
+            0 0 80px #ff3385;
+    }
+}
+
+/* Floating Hearts */
+.heart{
+    position:absolute;
+    bottom:-50px;
+    font-size:24px;
+    animation:float 6s linear infinite;
+    opacity:.8;
+}
+@keyframes float{
+    0%{transform:translateY(0) scale(1);}
+    100%{transform:translateY(-110vh) scale(1.5);}
+}
+
+.container{
+    background:rgba(0,0,0,0.25);
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 0 30px rgba(0,0,0,0.3);
+}
+
+button{
+    margin-top:20px;
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    font-size:20px;
+    cursor:pointer;
+    background:#ff4d6d;
+    color:white;
+    transition:.3s;
+}
+button:hover{
+    transform:scale(1.1);
+    background:#ff1744;
+}
+
+#letter{
+    margin-top:25px;
+    font-size:20px;
+    min-height:120px;
+    white-space:pre-line;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Music -->
+<audio id="music" loop>
+<source src="https://cdn.pixabay.com/audio/2022/03/15/audio_c8c8a73467.mp3">
+</audio>
+
+<div class="container">
+<h1 class="glow">Happy Birthday Rimjhim 🎂❤️</h1>
+<p>You are my happiness, my world, my everything 💕</p>
+
+<button onclick="startSurprise()">Open Your Surprise 🎁</button>
+
+<div id="letter"></div>
+</div>
+
+<script>
+// start surprise
+function startSurprise(){
+document.getElementById("music").play();
+typeWriter();
+createHearts();
+}
+
+// typewriter message
+const msg = `My Love Rimjhim ❤️,
+
+On your special day,
+I just want you to know...
+
+You are the most beautiful part of my life.
+Distance means nothing
+because my heart lives with you 💕
+
+I wish I could hold your hand today,
+but until then
+this little website carries all my love.
+
+Happy Birthday My Princess 🎂💖
+Forever Yours ❤️`;
+
+let i=0;
+function typeWriter(){
+if(i<msg.length){
+document.getElementById("letter").innerHTML+=msg.charAt(i);
+i++;
+setTimeout(typeWriter,40);
+}
+}
+
+// floating hearts
+function createHearts(){
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="💖";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+20)+"px";
+heart.style.animationDuration=(Math.random()*3+3)+"s";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),6000);
+},300);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mumuso - Your Lifestyle Store</title>
+    <link rel="stylesheet" href="mumuso.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Sidebar Toggle Button -->
+                <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <!-- Logo -->
+                <div class="logo">
+                    <h1>MUMUSO</h1>
+                </div>
+                
+                <!-- Navigation -->
+                <nav class="nav">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Cart Icon -->
+                <div class="cart-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21h6M9 21a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2M9 21a2 2 0 0 0-2-2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h2M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"></path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Menu</h2>
+            <button class="sidebar-close" id="sidebarClose" aria-label="Close sidebar">
+                <span>&times;</span>
+            </button>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="#home" class="sidebar-link">Home</a></li>
+                <li><a href="#products" class="sidebar-link">Products</a></li>
+                <li><a href="#bags" class="sidebar-link">Bags</a></li>
+                <li><a href="#perfumes" class="sidebar-link">Perfumes</a></li>
+                <li><a href="#accessories" class="sidebar-link">Accessories</a></li>
+                <li><a href="#franchise" class="sidebar-link">Franchise</a></li>
+                <li><a href="#about" class="sidebar-link">About Us</a></li>
+                <li><a href="#contact" class="sidebar-link">Contact</a></li>
+            </ul>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <div class="social-links">
+                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="Twitter">Twitter</a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <section class="hero">
+                <h2>Welcome to Mumuso</h2>
+                <p>Your one-stop destination for lifestyle products</p>
+            </section>
+
+            <section class="products">
+                <h2>Featured Products</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="bags.webp" alt="Bags">
+                        <div class="product-info">
+                            <h3>Bags</h3>
+                            <p class="price">$29.99</p>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="perfumes.webp" alt="Perfumes">
+                        <div class="product-info">
+                            <h3>Perfumes</h3>
+                            <p class="price">$39.99</p>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="hand bag.webp" alt="Hand Bags">
+                        <div class="product-info">
+                            <h3>Hand Bags</h3>
+                            <p class="price">$49.99</p>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="Small_perfume.webp" alt="Small Perfume">
+                        <div class="product-info">
+                            <h3>Small Perfume</h3>
+                            <p class="price">$19.99</p>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="phoneholder.webp" alt="Phone Holder">
+                        <div class="product-info">
+                            <h3>Phone Holder</h3>
+                            <p class="price">$12.99</p>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="teddy.webp" alt="Teddy">
+                        <div class="product-info">
+                            <h3>Teddy</h3>
+                            <p class="price">$24.99</p>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Us Section -->
+            <section id="about" class="about">
+                <h2>About Mumuso</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Mumuso is your premier destination for lifestyle products that blend quality, style, and affordability. Founded with a passion for bringing joy to everyday life, we offer carefully curated collections of bags, perfumes, accessories, and more.</p>
+                        <p>Our mission is to make high-quality lifestyle products accessible to everyone, ensuring that each item brings a touch of happiness and convenience to your daily routine.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="Winter_Wishlist.webp" alt="Mumuso Store">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Franchise Section -->
+            <section id="franchise" class="franchise">
+                <h2>Join Our Franchise</h2>
+                <div class="franchise-content">
+                    <div class="franchise-text">
+                        <h3>Partner with Mumuso</h3>
+                        <p>Looking for a rewarding business opportunity? Join the Mumuso family and become part of our growing network of successful franchise partners.</p>
+                        <ul>
+                            <li>Low investment, high returns</li>
+                            <li>Comprehensive training and support</li>
+                            <li>Established brand recognition</li>
+                            <li>Marketing and operational assistance</li>
+                        </ul>
+                        <button class="cta-button">Learn More</button>
+                    </div>
+                    <div class="franchise-image">
+                        <img src="franchise.webp" alt="Franchise Opportunity">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="contact">
+                <h2>Contact Us</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <div class="contact-item">
+                            <strong>Email:</strong> info@mumuso.com
+                        </div>
+                        <div class="contact-item">
+                            <strong>Phone:</strong> +1 (555) 123-4567
+                        </div>
+                        <div class="contact-item">
+                            <strong>Address:</strong> 123 Main Street, City, State 12345
+                        </div>
+                        <div class="contact-item">
+                            <strong>Hours:</strong> Mon-Fri 9AM-6PM, Sat 10AM-4PM
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form>
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Your Phone">
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Mumuso</h3>
+                    <p>Your lifestyle store for quality products at affordable prices.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Twitter">Twitter</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#franchise">Franchise</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="#bags">Bags</a></li>
+                        <li><a href="#perfumes">Perfumes</a></li>
+                        <li><a href="#accessories">Accessories</a></li>
+                        <li><a href="#gifts">Gifts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get special offers and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mumuso. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="mumuso.js"></script>
+</body>
+</html>
